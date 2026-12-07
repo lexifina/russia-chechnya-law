@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:19:45Z",
+ "generated": "2026-12-07T06:16:16Z",
  "latest": {
   "pravo-chechnya|russia/chechnya/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 658,
     "source_in_scope": 658
    },
-   "check_id": "ru-pravo-chechnya-20261206T052751Z",
+   "check_id": "ru-pravo-chechnya-20261207T052715Z",
    "commits": null,
    "corpus": "russia/chechnya/acts",
    "error": null,
-   "finished": "2026-12-06T05:29:07Z",
+   "finished": "2026-12-07T05:27:39Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region20: 658 law-type documents listed (every page read); 658 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "658 law-type documents in block region20; newest published 2026-12-03",
    "source": "pravo-chechnya",
-   "started": "2026-12-06T05:27:51Z",
+   "started": "2026-12-07T05:27:15Z",
    "unexplained": 0,
    "update": {
     "parts": []
