@@ -1,6 +1,6 @@
 # Chechen Republic: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 16 versions, from 2026-03-06 (latest in force: 2026-12-03) · <http://publication.pravo.gov.ru/documents/block/region20>
+Законы 2026 · 17 versions, from 2026-03-06 (latest in force: 2026-12-07) · <http://publication.pravo.gov.ru/documents/block/region20>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -44,6 +44,7 @@
 | Закон № 44-РЗ | [44-rz.md](44-rz.md) | 1 | 2026-11-05 |
 | Закон № 45-РЗ | [45-rz.md](45-rz.md) | 1 | 2026-11-05 |
 | Закон № 46-РЗ | [46-rz.md](46-rz.md) | 1 | 2026-11-19 |
+| Закон № 47-РЗ | [47-rz.md](47-rz.md) | 1 | 2026-12-07 |
 | Закон № 48-РЗ | [48-rz.md](48-rz.md) | 1 | 2026-12-03 |
 | Закон № 49-РЗ | [49-rz.md](49-rz.md) | 1 | 2026-12-03 |
 | Закон № 5-РЗ | [5-rz.md](5-rz.md) | 1 | 2026-03-17 |
