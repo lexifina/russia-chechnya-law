@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:16:42Z",
+ "generated": "2026-12-09T16:08:37Z",
  "latest": {
   "pravo-chechnya|russia/chechnya/acts": {
    "attempt": 1,
@@ -13,31 +13,25 @@
    },
    "census": {
     "checked": 659,
-    "current": 658,
+    "current": 659,
     "gone": 0,
-    "held": 658,
-    "newest_in_repo": "2026-12-03",
-    "pending": 1,
-    "repo": 658,
+    "held": 659,
+    "newest_in_repo": "2026-12-07",
+    "pending": 0,
+    "repo": 659,
     "source_in_scope": 659
    },
-   "check_id": "ru-pravo-chechnya-20261208T052532Z",
-   "commits": {
-    "count": 2,
-    "from": "dbfae7b6a8811dbd217dc6a8ee67f6aea786cfc5",
-    "to": "8ee1f36c343560efc8dee157e1bb7e9373159eac"
-   },
+   "check_id": "ru-pravo-chechnya-20261209T151628Z",
+   "commits": null,
    "corpus": "russia/chechnya/acts",
    "error": null,
-   "finished": "2026-12-08T05:26:04Z",
+   "finished": "2026-12-09T15:16:51Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region20: 659 law-type documents listed (every page read); 658 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region20: 659 law-type documents listed (every page read); 659 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "2000202612070001"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -45,28 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "2000202612070001"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "659 law-type documents in block region20; newest published 2026-12-07",
    "source": "pravo-chechnya",
-   "started": "2026-12-08T05:25:32Z",
+   "started": "2026-12-09T15:16:28Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261208-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
