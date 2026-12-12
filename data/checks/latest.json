@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:06:58Z",
+ "generated": "2026-12-12T15:06:40Z",
  "latest": {
   "pravo-chechnya|russia/chechnya/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-chechnya-20261211T150422Z",
+   "check_id": "ru-pravo-chechnya-20261212T150419Z",
    "commits": null,
    "corpus": "russia/chechnya/acts",
    "error": "RuntimeError: russia-chechnya-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:04:23Z",
+   "finished": "2026-12-12T15:04:21Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-chechnya",
-   "started": "2026-12-11T15:04:22Z",
+   "started": "2026-12-12T15:04:19Z",
    "unexplained": 0,
    "verify": null
   }
